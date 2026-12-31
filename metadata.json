@@ -1,0 +1,6 @@
+{
+  "name": "PulseGrid",
+  "description": "Personal health monitoring workspace for tracking vitals, symptoms, medications, and early clinical indications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
